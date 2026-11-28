@@ -14,7 +14,7 @@
     <managingEditor>kimujinyogi@gmail.com (じにょぎ)</managingEditor>
     <webMaster>kimujinyogi@gmail.com (じにょぎ)</webMaster>
     <copyright><a href="mailto:kimujinyogi@gmail.com">kimujinyogi@gmail.com</a></copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:00:00 +0900</lastBuildDate>
     
         <atom:link href="https://kimujinyogi.github.io/index.xml" rel="self" type="application/rss+xml" />
     
@@ -40,6 +40,24 @@
         
       
 
+      
+      <item>
+        <title>2026-11-29 ITニュースランキング</title>
+        <link>https://kimujinyogi.github.io/news/2026-11-29/</link>
+        <pubDate>Sun, 29 Nov 2026 04:00:00 +0900</pubDate>
+        <author>kimujinyogi@gmail.com (じにょぎ)</author>
+        <atom:modified>Sun, 29 Nov 2026 04:00:00 +0900</atom:modified>
+        <guid>https://kimujinyogi.github.io/news/2026-11-29/</guid>
+        <description>今日のITニュース TOP20 人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft Po</description>
+        
+        <dc:creator>じにょぎ</dc:creator>
+        
+        
+        
+        
+        
+        
+      </item>
       
       <item>
         <title>2026-11-28 ITニュースランキング</title>
@@ -1853,24 +1871,6 @@
         <atom:modified>Sat, 05 Sep 2026 04:00:00 +0900</atom:modified>
         <guid>https://kimujinyogi.github.io/news/2026-09-05/</guid>
         <description>今日のITニュース TOP20 いいかげんJRPGは「戦闘システム」から脱却しろよ - はてブ 新宿駅に「ごみ箱ロボット」出現 改札内を自動巡回 JR東が実証実験</description>
-        
-        <dc:creator>じにょぎ</dc:creator>
-        
-        
-        
-        
-        
-        
-      </item>
-      
-      <item>
-        <title>週間ITニュースランキング (2026-08-30 〜 2026-09-05)</title>
-        <link>https://kimujinyogi.github.io/news/weekly-2026-08-30/</link>
-        <pubDate>Sat, 05 Sep 2026 04:00:00 +0900</pubDate>
-        <author>kimujinyogi@gmail.com (じにょぎ)</author>
-        <atom:modified>Sat, 05 Sep 2026 04:00:00 +0900</atom:modified>
-        <guid>https://kimujinyogi.github.io/news/weekly-2026-08-30/</guid>
-        <description>今週のITニュース TOP20 いいかげんJRPGは「戦闘システム」から脱却しろよ - はてブ 新宿駅に「ごみ箱ロボット」出現 改札内を自動巡回 JR東が実証実験</description>
         
         <dc:creator>じにょぎ</dc:creator>
         
