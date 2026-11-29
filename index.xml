@@ -14,7 +14,7 @@
     <managingEditor>kimujinyogi@gmail.com (じにょぎ)</managingEditor>
     <webMaster>kimujinyogi@gmail.com (じにょぎ)</webMaster>
     <copyright><a href="mailto:kimujinyogi@gmail.com">kimujinyogi@gmail.com</a></copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:00:00 +0900</lastBuildDate>
     
         <atom:link href="https://kimujinyogi.github.io/index.xml" rel="self" type="application/rss+xml" />
     
@@ -40,6 +40,24 @@
         
       
 
+      
+      <item>
+        <title>2026-11-30 ITニュースランキング</title>
+        <link>https://kimujinyogi.github.io/news/2026-11-30/</link>
+        <pubDate>Mon, 30 Nov 2026 04:00:00 +0900</pubDate>
+        <author>kimujinyogi@gmail.com (じにょぎ)</author>
+        <atom:modified>Mon, 30 Nov 2026 04:00:00 +0900</atom:modified>
+        <guid>https://kimujinyogi.github.io/news/2026-11-30/</guid>
+        <description>今日のITニュース TOP20 一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ - はてブ ソフトウェアファクトリーを構築する Mastra Factory を試し</description>
+        
+        <dc:creator>じにょぎ</dc:creator>
+        
+        
+        
+        
+        
+        
+      </item>
       
       <item>
         <title>2026-11-29 ITニュースランキング</title>
@@ -1853,24 +1871,6 @@
         <atom:modified>Sun, 06 Sep 2026 04:00:00 +0900</atom:modified>
         <guid>https://kimujinyogi.github.io/news/2026-09-06/</guid>
         <description>今日のITニュース TOP19 リモートチームなら通話の音質に命をかけて欲しい - モヒカン技術ブログ - はてブ Claude Code の Rules はもう死んでいる - kawasin73の</description>
-        
-        <dc:creator>じにょぎ</dc:creator>
-        
-        
-        
-        
-        
-        
-      </item>
-      
-      <item>
-        <title>2026-09-05 ITニュースランキング</title>
-        <link>https://kimujinyogi.github.io/news/2026-09-05/</link>
-        <pubDate>Sat, 05 Sep 2026 04:00:00 +0900</pubDate>
-        <author>kimujinyogi@gmail.com (じにょぎ)</author>
-        <atom:modified>Sat, 05 Sep 2026 04:00:00 +0900</atom:modified>
-        <guid>https://kimujinyogi.github.io/news/2026-09-05/</guid>
-        <description>今日のITニュース TOP20 いいかげんJRPGは「戦闘システム」から脱却しろよ - はてブ 新宿駅に「ごみ箱ロボット」出現 改札内を自動巡回 JR東が実証実験</description>
         
         <dc:creator>じにょぎ</dc:creator>
         
