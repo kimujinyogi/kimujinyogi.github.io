@@ -14,7 +14,7 @@
     <managingEditor>kimujinyogi@gmail.com (じにょぎ)</managingEditor>
     <webMaster>kimujinyogi@gmail.com (じにょぎ)</webMaster>
     <copyright><a href="mailto:kimujinyogi@gmail.com">kimujinyogi@gmail.com</a></copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:00:00 +0900</lastBuildDate>
     
         <atom:link href="https://kimujinyogi.github.io/index.xml" rel="self" type="application/rss+xml" />
     
@@ -40,6 +40,24 @@
         
       
 
+      
+      <item>
+        <title>2026-12-04 ITニュースランキング</title>
+        <link>https://kimujinyogi.github.io/news/2026-12-04/</link>
+        <pubDate>Fri, 04 Dec 2026 04:00:00 +0900</pubDate>
+        <author>kimujinyogi@gmail.com (じにょぎ)</author>
+        <atom:modified>Fri, 04 Dec 2026 04:00:00 +0900</atom:modified>
+        <guid>https://kimujinyogi.github.io/news/2026-12-04/</guid>
+        <description>今日のITニュース TOP20 「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCE</description>
+        
+        <dc:creator>じにょぎ</dc:creator>
+        
+        
+        
+        
+        
+        
+      </item>
       
       <item>
         <title>2026-12-03 ITニュースランキング</title>
@@ -1853,24 +1871,6 @@
         <atom:modified>Thu, 10 Sep 2026 04:00:00 +0900</atom:modified>
         <guid>https://kimujinyogi.github.io/news/2026-09-10/</guid>
         <description>今日のITニュース TOP20 プロジェクトマネジメントの教科書（内製チーム向け） - はてブ 「菜の花がおかしい」――イラストレーター制作うたうマラソン大会</description>
-        
-        <dc:creator>じにょぎ</dc:creator>
-        
-        
-        
-        
-        
-        
-      </item>
-      
-      <item>
-        <title>2026-09-09 ITニュースランキング</title>
-        <link>https://kimujinyogi.github.io/news/2026-09-09/</link>
-        <pubDate>Wed, 09 Sep 2026 04:00:00 +0900</pubDate>
-        <author>kimujinyogi@gmail.com (じにょぎ)</author>
-        <atom:modified>Wed, 09 Sep 2026 04:00:00 +0900</atom:modified>
-        <guid>https://kimujinyogi.github.io/news/2026-09-09/</guid>
-        <description>今日のITニュース TOP20 AIっぽくない画像を作る画風プロンプト38種類＋テンプレート - Qiita - はてブ 「離婚してから自分が性格悪いことに気づいた」の人</description>
         
         <dc:creator>じにょぎ</dc:creator>
         
