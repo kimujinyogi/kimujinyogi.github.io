@@ -14,7 +14,7 @@
     <managingEditor>kimujinyogi@gmail.com (じにょぎ)</managingEditor>
     <webMaster>kimujinyogi@gmail.com (じにょぎ)</webMaster>
     <copyright><a href="mailto:kimujinyogi@gmail.com">kimujinyogi@gmail.com</a></copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 04:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:00:00 +0900</lastBuildDate>
     
         <atom:link href="https://kimujinyogi.github.io/index.xml" rel="self" type="application/rss+xml" />
     
@@ -40,6 +40,24 @@
         
       
 
+      
+      <item>
+        <title>2026-12-13 ITニュースランキング</title>
+        <link>https://kimujinyogi.github.io/news/2026-12-13/</link>
+        <pubDate>Sun, 13 Dec 2026 04:00:00 +0900</pubDate>
+        <author>kimujinyogi@gmail.com (じにょぎ)</author>
+        <atom:modified>Sun, 13 Dec 2026 04:00:00 +0900</atom:modified>
+        <guid>https://kimujinyogi.github.io/news/2026-12-13/</guid>
+        <description>今日のITニュース TOP20 セコムトラストシステムズの電子証明書発行に不備、約14万3,000件が失効対象に 国立情報学研究所（NII）が緊急再発行を</description>
+        
+        <dc:creator>じにょぎ</dc:creator>
+        
+        
+        
+        
+        
+        
+      </item>
       
       <item>
         <title>2026-12-12 ITニュースランキング</title>
@@ -1853,24 +1871,6 @@
         <atom:modified>Sat, 19 Sep 2026 04:00:00 +0900</atom:modified>
         <guid>https://kimujinyogi.github.io/news/2026-09-19/</guid>
         <description>今日のITニュース TOP20 緊急で社内Jev勉強会を開催したらアイデアがバンバン出て頭が柔らかくなった - LayerX エンジニアブログ - はてブ 既存の LLM が CPU なら、</description>
-        
-        <dc:creator>じにょぎ</dc:creator>
-        
-        
-        
-        
-        
-        
-      </item>
-      
-      <item>
-        <title>週間ITニュースランキング (2026-09-13 〜 2026-09-19)</title>
-        <link>https://kimujinyogi.github.io/news/weekly-2026-09-13/</link>
-        <pubDate>Sat, 19 Sep 2026 04:00:00 +0900</pubDate>
-        <author>kimujinyogi@gmail.com (じにょぎ)</author>
-        <atom:modified>Sat, 19 Sep 2026 04:00:00 +0900</atom:modified>
-        <guid>https://kimujinyogi.github.io/news/weekly-2026-09-13/</guid>
-        <description>今週のITニュース TOP20 緊急で社内Jev勉強会を開催したらアイデアがバンバン出て頭が柔らかくなった - LayerX エンジニアブログ - はてブ 既存の LLM が CPU なら、</description>
         
         <dc:creator>じにょぎ</dc:creator>
         
