@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー — LinguaFold</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #e7e5e4;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --card: #1f1f1d;
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --border: #2e2e2b;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    nav a { color: var(--accent); text-decoration: none; margin-right: 12px; }
+    nav a.active { color: var(--text); font-weight: 700; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <div>
+        <a class="active" href="./ja.html">日本語</a>
+        <a href="./en.html">English</a>
+        <a href="./ko.html">한국어</a>
+      </div>
+      <div>
+        <a href="../support/index.html">サポートページ</a>
+      </div>
+    </nav>
+
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">アプリ名: LinguaFold ／ 最終更新日: 2026年12月11日</p>
+
+    <p>
+      LinguaFold（以下「本アプリ」）は、ユーザーのプライバシーを最優先に設計されています。本プライバシーポリシーでは、本アプリにおけるデータの取り扱いについて説明します。
+    </p>
+
+    <h2>1. 個人情報の収集について</h2>
+    <p>
+      本アプリは、ユーザーの個人情報（氏名、メールアドレス、位置情報、識別子、利用状況データ等）を<strong>一切収集しません</strong>。アカウント登録は不要であり、広告SDK・アクセス解析SDK・トラッキングツールも組み込んでいません。
+    </p>
+
+    <h2>2. データの保存場所（ローカル保存）</h2>
+    <ul>
+      <li>本アプリに取り込んだ書籍・文章、AI解説結果、保存した単語・文法、読書進捗などのデータは、すべてお使いのデバイス内（SwiftData および UserDefaults）にローカル保存されます。</li>
+      <li>ホーム画面ウィジェットへの表示のため、デバイス内の App Group コンテナを通じてのみ本アプリとウィジェット間でデータを共有します。</li>
+      <li>開発者のサーバーへこれらのデータが送信されることはありません。</li>
+    </ul>
+
+    <h2>3. カメラ・OCR およびオンデバイス AI の利用</h2>
+    <ul>
+      <li><strong>カメラおよび文字認識（Vision OCR）</strong>: 紙の書籍ページを読み取るためにカメラ権限を使用します。撮影された画像および認識されたテキストはすべてデバイス内で処理され、外部サーバーへ送信されません。</li>
+      <li><strong>AI による文解説（Apple Foundation Models）</strong>: 6段階の文解説・翻訳・語彙解析は Apple Intelligence のオンデバイスモデル上で実行されます。読書内容が開発者のサーバーに送信されることはありません。</li>
+    </ul>
+
+    <h2>4. 外部サービスとの通信（ユーザーの操作による場合のみ）</h2>
+    <p>本アプリは、以下の機能についてユーザーが明示的に操作した場合にのみ外部と通信します。</p>
+    <ul>
+      <li><strong>Kokoro TTS 音声モデルのダウンロード</strong>: 設定画面から高品質オンデバイス音声モデル（Kokoro TTS）のダウンロードを選択した場合、Hugging Face（<code>huggingface.co</code>）の公開リポジトリからモデルファイルを HTTPS 経由でダウンロードし、デバイス内の <code>Application Support</code> フォルダに保存します。この通信ではユーザーデータを送信しませんが、アクセス時の一般的な通信情報（IPアドレス等）は Hugging Face のプライバシーポリシーに従って処理されます。</li>
+      <li><strong>外部辞書・Web検索・Web翻訳リンク</strong>: 文詳細画面で外部辞書（Weblio、Naver辞書、Jisho、Cambridge 等）、Google 検索、または Google 翻訳のボタンをタップした場合、まずアプリ内の Web 表示（<code>WKWebView</code>）で該当の外部ページが開かれ、必要に応じて Safari で開くこともできます。外部サービス上でのデータ取り扱いは各サービス提供元のプライバシーポリシーに従います。</li>
+    </ul>
+
+    <h2>5. 匿名フィードバック・お問い合わせについて</h2>
+    <p>
+      本アプリの設定画面からアプリ内ブラウザ（<code>SFSafariViewController</code>）で匿名フィードバックフォーム（Google フォーム）を開くことができます（サポートページからも同じフォームを利用できます）。設定画面からフォームを開く際、不具合調査や改善の参考にするため、個人を特定しない技術情報（アプリバージョン・OS バージョン・学習言語）のみが URL パラメータとして自動入力されます。メールアドレス入力欄や端末識別子（IDFV 等）の送信はなく、読書データも一切添付されません。また、ユーザーがフォームを送信するまで内容は送信されず、送信された内容は本アプリの改善およびサポート対応の目的のみに利用します。
+    </p>
+
+    <h2>6. お子様のプライバシー</h2>
+    <p>
+      本アプリは個人情報を収集しないため、13歳未満のお子様を含むすべての年齢層のユーザーから個人情報を意図的に収集することはありません。
+    </p>
+
+    <h2>7. プライバシーポリシーの変更</h2>
+    <p>
+      将来的に iCloud 同期などの新機能を追加する場合を含め、本プライバシーポリシーの内容を変更することがあります。重要な変更がある場合は、本ページにて更新日とともに公表します。
+    </p>
+
+    <h2>8. お問い合わせ</h2>
+    <p>
+      本プライバシーポリシーに関するご質問やご意見は、サポートページまたは匿名フィードバックフォームよりお送りください。<br />
+      サポートページ: <a href="../support/index.html">LinguaFold サポート</a><br />
+      匿名フィードバックフォーム: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHkA61wNax76WZP1F6rtG53CnqZi1HLNxhQv9EpHk1IeC1ig/viewform" target="_blank" rel="noopener">LinguaFold フィードバック（Google フォーム）</a>
+    </p>
+
+    <footer>
+      &copy; 2026 LinguaFold
+    </footer>
+  </main>
+</body>
+</html>
+
