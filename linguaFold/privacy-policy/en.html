@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LinguaFold</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #e7e5e4;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --card: #1f1f1d;
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --border: #2e2e2b;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    nav a { color: var(--accent); text-decoration: none; margin-right: 12px; }
+    nav a.active { color: var(--text); font-weight: 700; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <div>
+        <a href="./ja.html">日本語</a>
+        <a class="active" href="./en.html">English</a>
+        <a href="./ko.html">한국어</a>
+      </div>
+      <div>
+        <a href="../support/index.html">Support</a>
+      </div>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">App: LinguaFold &middot; Last Updated: December 11, 2026</p>
+
+    <p>
+      LinguaFold ("the App") is built with a privacy-first architecture. This Privacy Policy explains how your data is handled when you use the App.
+    </p>
+
+    <h2>1. No Personal Data Collection</h2>
+    <p>
+      LinguaFold <strong>does not collect any personal data</strong> (such as your name, email address, location, device identifiers, or usage analytics). No account registration is required, and the App contains no advertising SDKs, analytics SDKs, or tracking technologies.
+    </p>
+
+    <h2>2. Local-Only Data Storage</h2>
+    <ul>
+      <li>Your imported books, text, AI sentence analyses, saved words, grammar notes, and reading progress are stored locally on your device using SwiftData and UserDefaults.</li>
+      <li>To display your study content in the Home Screen Widget, data is shared strictly on-device between the App and its Widget via a local App Group container.</li>
+      <li>None of this data is transmitted to developer servers.</li>
+    </ul>
+
+    <h2>3. Camera, OCR &amp; On-Device AI</h2>
+    <ul>
+      <li><strong>Camera &amp; Vision OCR</strong>: Camera access is used solely to scan physical book pages and extract text. Captured images and recognized text are processed entirely on-device and are never uploaded to external servers.</li>
+      <li><strong>On-Device AI Analysis (Apple Foundation Models)</strong>: 6-stage sentence explanations, translations, and vocabulary breakdowns run locally on your device via Apple Intelligence. Your reading content is never sent to developer servers.</li>
+    </ul>
+
+    <h2>4. User-Initiated Network Requests</h2>
+    <p>The App only makes network connections when you explicitly trigger the following optional actions:</p>
+    <ul>
+      <li><strong>Kokoro TTS Voice Model Download</strong>: If you choose to download the optional Kokoro TTS voice model in Settings, the App downloads public model files over HTTPS from Hugging Face (<code>huggingface.co</code>) and stores them locally in your device's <code>Application Support</code> directory. No personal data is sent by the App, though standard HTTP request metadata (such as IP address) is subject to Hugging Face's privacy policy.</li>
+      <li><strong>External Dictionary, Search &amp; Translation Links</strong>: When you tap an external lookup button (such as Google Search, Google Translate, Naver Dictionary, Weblio, Jisho, or Cambridge Dictionary), the third-party website first opens inside an in-app web view (<code>WKWebView</code>), with an option to open it in Safari. Data handling on those external websites is governed by their respective privacy policies.</li>
+    </ul>
+
+    <h2>5. Anonymous Feedback &amp; Support</h2>
+    <p>
+      You can open our anonymous feedback form (Google Forms) directly from Settings using the in-app browser (<code>SFSafariViewController</code>) or via the Support page. When opened from Settings, only non-personal technical context—app version, OS version, and learning language—is pre-filled via URL parameters to help us improve the App. The form has no email field, never sends a device identifier (such as IDFV), and never attaches your reading content or personal data. Nothing is submitted unless you voluntarily submit the form, and submitted responses are used solely to improve the App and provide support.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Because the App does not collect personal information, we do not knowingly collect personal data from children under 13 or users of any age.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy if new features (such as optional iCloud sync) are introduced in future versions. Any updates will be posted on this page with a revised "Last Updated" date.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, please visit our Support page or submit an inquiry via our anonymous feedback form:<br />
+      Support: <a href="../support/index.html">LinguaFold Support</a><br />
+      Anonymous Feedback Form: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHkA61wNax76WZP1F6rtG53CnqZi1HLNxhQv9EpHk1IeC1ig/viewform" target="_blank" rel="noopener">LinguaFold Feedback (Google Form)</a>
+    </p>
+
+    <footer>
+      &copy; 2026 LinguaFold
+    </footer>
+  </main>
+</body>
+</html>
+
