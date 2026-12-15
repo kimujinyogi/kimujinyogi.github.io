@@ -83,7 +83,7 @@
 
     <h2>1. Personal Data Collection</h2>
     <p>
-      The developer <strong>does not collect or store</strong> your personal data (such as your name, email address, location, or device identifiers) through the App. No account registration is required, and the App does not include advertising SDKs or tracking tools. At present, the developer does not collect information for usage analytics. Please note that when the App communicates with external services as described below, technical information such as your IP address or User-Agent may be transmitted to those external services.
+      The developer <strong>does not collect or store</strong> your personal data (such as your name, email address, location, or device identifiers) through the App. No account registration is required, and the App does not include advertising SDKs or tracking tools. However, to help improve the App, we collect anonymous usage analytics via TelemetryDeck as described below (which you can turn off at any time in Settings). Please note that when the App communicates with external services as described below, technical information such as your IP address or User-Agent may be transmitted to those external services.
     </p>
 
     <h2>2. Local-Only Data Storage</h2>
@@ -100,38 +100,49 @@
     </ul>
 
     <h2>4. User-Initiated Network Requests</h2>
-    <p>The App only makes network connections when you explicitly trigger the following optional actions:</p>
+    <p>Except for the anonymous usage analytics described below (which can be disabled in Settings), the App only makes network connections when you explicitly trigger the following optional actions:</p>
     <ul>
       <li><strong>Kokoro TTS Voice Model Download</strong>: If you choose to download the optional Kokoro TTS voice model in Settings, the App downloads public model files over HTTPS from Hugging Face (<code>huggingface.co</code>) and stores them locally in your device's <code>Application Support</code> directory. The developer does not collect user data through this request, but technical information such as your IP address and User-Agent is transmitted to Hugging Face and handled in accordance with Hugging Face's privacy policy. The developer has no access to this information.</li>
       <li><strong>External Dictionary, Search &amp; Translation Links</strong>: When you tap an external lookup button (such as Google Search, Google Translate, Naver Dictionary, Weblio, Jisho, or Cambridge Dictionary), the third-party website first opens inside an in-app web view (<code>WKWebView</code>), with an option to open it in Safari. Data handling on those external websites is governed by their respective privacy policies.</li>
     </ul>
 
-    <h2>5. Anonymous Feedback &amp; Support</h2>
+    <h2>5. Anonymous Usage Analytics (TelemetryDeck)</h2>
+    <p>
+      To improve features and overall quality, the App uses <strong>TelemetryDeck</strong>, a privacy-focused analytics service, to collect anonymous usage data.
+    </p>
+    <ul>
+      <li><strong>Information Collected</strong>: Only non-personal statistical information, such as feature usage counts, selected language, app launches and continued usage (retention), and OS/app versions.</li>
+      <li><strong>Information Not Collected</strong>: Your imported books or text content, search queries, saved words or grammar notes, and any personally identifiable information (such as your name, email address, or device identifiers) are never included.</li>
+      <li><strong>Opt-Out</strong>: You can stop sending usage data at any time by turning off "Send Usage Analytics" in the App's Settings screen.</li>
+      <li><strong>Purpose</strong>: Collected data is used solely to improve the App's features and quality, and is never used for advertising or sold to third parties. For details on how TelemetryDeck handles data, please review the <a href="https://telemetrydeck.com/privacy/" target="_blank" rel="noopener">TelemetryDeck Privacy Policy</a>.</li>
+    </ul>
+
+    <h2>6. Anonymous Feedback &amp; Support</h2>
     <p>
       You can open our anonymous feedback form (Google Forms) directly from Settings using the in-app browser (<code>SFSafariViewController</code>) or via the Support page. When opened from Settings, only non-personal technical context—app version, OS version, and learning language—is pre-filled via URL parameters to help us improve the App. The form has no email field, never sends a device identifier (such as IDFV), and never attaches your reading content or personal data. Submitting the form is entirely voluntary. Submitted content is transmitted to the developer via Google's service (Google Forms), and data handling on Google's service is governed by Google's privacy policy. Submitted responses are used solely to provide support and improve the App, and are not shared with third parties.
     </p>
 
-    <h2>6. Children's Privacy</h2>
+    <h2>7. Children's Privacy</h2>
     <p>
       The developer does not knowingly collect personal information from children under 13. Because the developer does not retain users' personal information, there is no retained data subject to deletion.
     </p>
 
-    <h2>7. Changes to This Policy</h2>
+    <h2>8. Changes to This Policy</h2>
     <p>
       This Privacy Policy may be updated as needed. Any changes will be announced on this page along with the revised "Last Updated" date.
     </p>
 
-    <h2>8. Disclaimer (External Services)</h2>
+    <h2>9. Disclaimer (External Services)</h2>
     <p>
-      The developer assumes no responsibility for the content, accuracy, availability, outages, or data handling practices of external services accessed through the App (such as Hugging Face, Google services, and external dictionary, search, or translation websites). Please review the terms of service and privacy policies of each respective provider when using external services.
+      The developer assumes no responsibility for the content, accuracy, availability, outages, or data handling practices of external services accessed through the App (such as TelemetryDeck, Hugging Face, Google services, and external dictionary, search, or translation websites). Please review the terms of service and privacy policies of each respective provider when using external services.
     </p>
 
-    <h2>9. Governing Law</h2>
+    <h2>10. Governing Law</h2>
     <p>
       This Privacy Policy shall be governed by and construed in accordance with the laws of Japan.
     </p>
 
-    <h2>10. Contact</h2>
+    <h2>11. Contact</h2>
     <p>
       If you have questions or comments about this Privacy Policy, please visit our Support page or submit them via our anonymous feedback form. Please note that the developer does not guarantee a response to submitted inquiries.<br />
       Support: <a href="../support/index.html">LinguaFold Support</a><br />
