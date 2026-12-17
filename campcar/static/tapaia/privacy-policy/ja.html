@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー — Tapaia</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #e7e5e4;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --card: #1f1f1d;
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --border: #2e2e2b;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    nav a { color: var(--accent); text-decoration: none; margin-right: 12px; }
+    nav a.active { color: var(--text); font-weight: 700; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <div>
+        <a class="active" href="./ja.html">日本語</a>
+        <a href="./en.html">English</a>
+        <a href="./ko.html">한국어</a>
+      </div>
+      <div>
+        <a href="../support/index.html">サポートページ</a>
+      </div>
+    </nav>
+
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">アプリ名: Tapaia（タパイア） ／ 最終更新日: 2026年12月17日</p>
+
+    <p>
+      Tapaia（以下「本アプリ」）は、ユーザーのプライバシーを最優先に設計されています。本プライバシーポリシーでは、本アプリにおけるデータの取り扱いについて説明します。
+    </p>
+
+    <h2>1. 個人情報の収集について</h2>
+    <p>
+      開発者は、本アプリを通じてユーザーの個人情報（氏名、メールアドレス、位置情報、端末識別子等）を<strong>収集・保存しません</strong>。アカウント登録は不要であり、広告SDKやトラッキングツールは組み込んでいません。ただし、アプリの改善を目的として、後述のとおり TelemetryDeck を用いた匿名の利用状況分析を行っています（設定画面からいつでもオフにできます）。なお、後述の外部サービスとの通信に伴い、IPアドレスや User-Agent 等の技術情報が当該外部サービスに送信される場合があります。
+    </p>
+
+    <h2>2. データの保存場所（ローカル保存）</h2>
+    <ul>
+      <li>本アプリに取り込んだ書籍・文章、AI解説結果、保存した単語・文法、読書進捗などのデータは、すべてお使いのデバイス内（SwiftData および UserDefaults）にローカル保存されます。</li>
+      <li>ホーム画面ウィジェットへの表示のため、デバイス内の App Group コンテナを通じてのみ本アプリとウィジェット間でデータを共有します。</li>
+      <li>開発者のサーバーへこれらのデータが送信されることはありません。</li>
+    </ul>
+
+    <h2>3. カメラ・OCR およびオンデバイス AI の利用</h2>
+    <ul>
+      <li><strong>カメラおよび文字認識（Vision OCR）</strong>: 紙の書籍ページを読み取るためにカメラ権限を使用します。撮影された画像および認識されたテキストはすべてデバイス内で処理され、外部サーバーへ送信されません。</li>
+      <li><strong>AI による文解説（Apple Foundation Models）</strong>: 6段階の文解説・翻訳・語彙解析は Apple Intelligence のオンデバイスモデル上で実行されます。読書内容が開発者のサーバーに送信されることはありません。</li>
+    </ul>
+
+    <h2>4. ユーザーの操作による外部サービスとの通信</h2>
+    <p>本アプリは、後述の匿名利用状況分析（設定でオフ可能）を除き、以下の機能についてユーザーが明示的に操作した場合にのみ外部と通信します。</p>
+    <ul>
+      <li><strong>Kokoro TTS 音声モデルのダウンロード</strong>: 設定画面から高品質オンデバイス音声モデル（Kokoro TTS）のダウンロードを選択した場合、Hugging Face（<code>huggingface.co</code>）の公開リポジトリからモデルファイルを HTTPS 経由でダウンロードし、デバイス内の <code>Application Support</code> フォルダに保存します。この通信では開発者がユーザーデータを収集することはありませんが、IPアドレスや User-Agent 等の技術情報が Hugging Face に送信され、同社のプライバシーポリシーに従って処理されます。開発者はこれらの情報にアクセスできません。</li>
+      <li><strong>外部辞書・Web検索・Web翻訳リンク</strong>: 文詳細画面で外部辞書（Weblio、Naver辞書、Jisho、Cambridge 等）、Google 検索、または Google 翻訳のボタンをタップした場合、まずアプリ内の Web 表示（<code>WKWebView</code>）で該当の外部ページが開かれ、必要に応じて Safari で開くこともできます。外部サービス上でのデータ取り扱いは各サービス提供元のプライバシーポリシーに従います。</li>
+    </ul>
+
+    <h2>5. 匿名の利用状況分析（TelemetryDeck）</h2>
+    <p>
+      本アプリでは、機能の改善および品質向上を目的として、プライバシーに配慮した分析サービスである <strong>TelemetryDeck</strong> を利用し、匿名の利用状況データを収集しています。
+    </p>
+    <ul>
+      <li><strong>収集する情報</strong>: 機能の利用回数、選択中の言語、アプリの起動・継続利用状況、OS・アプリバージョンなど、個人を特定しない統計情報のみを収集します。</li>
+      <li><strong>収集しない情報</strong>: 取り込んだ書籍・文章の本文、検索語句、保存した単語・文法、および氏名・メールアドレス・端末識別子など個人を特定する情報は一切含まれません。</li>
+      <li><strong>オプトアウト（送信の停止）</strong>: アプリ内の「設定」画面にある「利用状況の送信」をオフにすることで、いつでも利用状況データの送信を停止できます。</li>
+      <li><strong>利用目的</strong>: 収集した情報は本アプリの機能改善および品質向上の目的のみに利用し、広告配信や第三者への販売・提供は行いません。TelemetryDeck におけるデータの取り扱いについては、<a href="https://telemetrydeck.com/privacy/" target="_blank" rel="noopener">TelemetryDeck のプライバシーポリシー</a>をご確認ください。</li>
+    </ul>
+
+    <h2>6. 匿名フィードバック・お問い合わせについて</h2>
+    <p>
+      本アプリの設定画面からアプリ内ブラウザ（<code>SFSafariViewController</code>）で匿名フィードバックフォーム（Google フォーム）を開くことができます（サポートページからも同じフォームを利用できます）。設定画面からフォームを開く際、不具合調査や改善の参考にするため、個人を特定しない技術情報（アプリバージョン・OS バージョン・学習言語）のみが URL パラメータとして自動入力されます。メールアドレス入力欄や端末識別子（IDFV 等）の送信はなく、読書データも一切添付されません。フォームからの送信は任意であり、送信内容は Google のサービス（Google フォーム）経由で開発者に送信されます（Google のサービス上でのデータ取り扱いは Google のプライバシーポリシーに従います）。送信された内容はサポート対応および本アプリの改善の目的のみに利用し、第三者へ提供することはありません。
+    </p>
+
+    <h2>7. お子様のプライバシー</h2>
+    <p>
+      開発者は、13歳未満のお子様から意図的に個人情報を収集することはありません。また、開発者はユーザーの個人情報を保持していないため、削除の対象となる保持データはありません。
+    </p>
+
+    <h2>8. プライバシーポリシーの変更</h2>
+    <p>
+      本プライバシーポリシーの内容は、必要に応じて変更することがあります。変更した場合は、本ページにて最終更新日とともに告知します。
+    </p>
+
+    <h2>9. 免責事項（外部サービス）</h2>
+    <p>
+      本アプリから利用する外部サービス（TelemetryDeck、Hugging Face、Google のサービス、外部辞書・検索・翻訳サイト等）の内容、正確性、可用性、障害、またはそれらにおけるデータの取り扱いについて、開発者は一切の責任を負いません。外部サービスの利用に際しては、各サービス提供元の利用規約およびプライバシーポリシーをご確認ください。
+    </p>
+
+    <h2>10. 準拠法</h2>
+    <p>
+      本プライバシーポリシーの解釈および適用は、日本法に準拠するものとします。
+    </p>
+
+    <h2>11. お問い合わせ</h2>
+    <p>
+      本プライバシーポリシーに関するご質問やご意見は、サポートページまたは匿名フィードバックフォームよりお送りください。なお、お送りいただいた内容に対して開発者からの返信を保証するものではありません。<br />
+      サポートページ: <a href="../support/index.html">Tapaia サポート</a><br />
+      匿名フィードバックフォーム: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHkA61wNax76WZP1F6rtG53CnqZi1HLNxhQv9EpHk1IeC1ig/viewform" target="_blank" rel="noopener">Tapaia フィードバック（Google フォーム）</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Tapaia
+    </footer>
+  </main>
+</body>
+</html>

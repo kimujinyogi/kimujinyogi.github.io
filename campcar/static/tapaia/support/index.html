@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tapaia — Support / サポート / 지원</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #e7e5e4;
+      --accent: #2563eb;
+      --pill-bg: #f5f5f4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --card: #1f1f1d;
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --border: #2e2e2b;
+        --accent: #60a5fa;
+        --pill-bg: #292926;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 1.4rem; font-weight: 700; margin: 0; }
+    .lang-switch { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--pill-bg);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .lang-panel { display: none; }
+    .lang-panel.active { display: block; }
+    h1 { margin: 0 0 8px; font-size: 1.65rem; }
+    .lead { color: var(--muted); margin-top: 0; margin-bottom: 24px; }
+    h2 { margin-top: 28px; font-size: 1.15rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    details {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+    }
+    summary { font-weight: 600; cursor: pointer; }
+    details p { margin: 10px 0 0; color: var(--muted); }
+    .cta-box {
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 16px;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Tapaia</p>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn" data-lang="ja" type="button">日本語</button>
+        <button class="lang-btn" data-lang="en" type="button">English</button>
+        <button class="lang-btn" data-lang="ko" type="button">한국어</button>
+      </div>
+    </header>
+
+    <!-- Japanese -->
+    <section id="panel-ja" class="lang-panel" lang="ja">
+      <h1>サポート</h1>
+      <p class="lead">Tapaia（タパイア）の使い方・よくある質問・お問い合わせ窓口です。</p>
+
+      <h2>よくある質問 (FAQ)</h2>
+      <details>
+        <summary>オンデバイス AI の文解説が利用できない場合は？</summary>
+        <p>6段階の文解説機能は Apple Intelligence（Foundation Models）をデバイス上で実行します。iOS 26 以降かつ Apple Intelligence 対応デバイスで、設定から Apple Intelligence が有効になっていることをご確認ください。</p>
+      </details>
+      <details>
+        <summary>Kokoro TTS 音声モデルのダウンロード・削除方法は？</summary>
+        <p>アプリ内の「設定」画面から Kokoro TTS モデルをダウンロードできます。Kokoro TTS は英語・日本語の読み上げに対応しており（韓国語は iOS 標準音声を使用します）、ダウンロード後はオフラインで利用でき、不要な場合は同じ設定画面からいつでも削除してストレージを空けられます。</p>
+      </details>
+      <details>
+        <summary>紙の本をカメラでスキャンした画像やテキストは外部に送信されますか？</summary>
+        <p>いいえ。Vision OCR による文字認識、AI による文解説、書籍・読書データの保存はすべてお使いのデバイス内で完結します。</p>
+      </details>
+      <details>
+        <summary>対応している言語を教えてください。</summary>
+        <p>アプリの UI・解説・学習言語として、日本語・英語・韓国語の3言語に対応しています。</p>
+      </details>
+
+      <h2>お問い合わせ・フィードバック</h2>
+      <div class="cta-box">
+        <p style="margin-top: 0;">不具合の報告や機能のご要望は、匿名フィードバックフォームよりお送りください（アプリ内の「設定」画面からも直接開けます）。</p>
+        <p style="margin-bottom: 0;">・匿名フィードバックフォーム: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHkA61wNax76WZP1F6rtG53CnqZi1HLNxhQv9EpHk1IeC1ig/viewform" target="_blank" rel="noopener">Tapaia フィードバック（Google フォーム）</a></p>
+      </div>
+
+      <p style="margin-top: 20px;"><a href="../privacy-policy/ja.html">プライバシーポリシー（日本語）を見る</a></p>
+    </section>
+
+    <!-- English -->
+    <section id="panel-en" class="lang-panel" lang="en">
+      <h1>Support</h1>
+      <p class="lead">Help, frequently asked questions, and contact information for Tapaia.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>Why is on-device AI sentence analysis unavailable on my device?</summary>
+        <p>6-stage sentence analysis runs locally using Apple Intelligence (Foundation Models). Please make sure you are using iOS 26 or later on an Apple Intelligence-compatible device with Apple Intelligence enabled in iOS Settings.</p>
+      </details>
+      <details>
+        <summary>How do I download or remove the Kokoro TTS voice model?</summary>
+        <p>Open the Settings tab inside Tapaia to download the optional Kokoro TTS model. Kokoro TTS supports English and Japanese voices (Korean uses standard iOS speech synthesis). Once downloaded, it works offline and can be deleted anytime from the same screen to free up storage.</p>
+      </details>
+      <details>
+        <summary>Are scanned book pages or reading notes uploaded to any server?</summary>
+        <p>No. Camera OCR (Vision), AI sentence analysis, and your library data are processed and stored locally on your device.</p>
+      </details>
+      <details>
+        <summary>Which languages are supported?</summary>
+        <p>Tapaia supports English, Japanese, and Korean for the app interface, explanations, and reading study.</p>
+      </details>
+
+      <h2>Contact &amp; Feedback</h2>
+      <div class="cta-box">
+        <p style="margin-top: 0;">Have a bug report, question, or feature request? Reach out via our anonymous feedback form (also accessible directly from the Settings screen inside the app).</p>
+        <p style="margin-bottom: 0;">&bull; Anonymous Feedback Form: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHkA61wNax76WZP1F6rtG53CnqZi1HLNxhQv9EpHk1IeC1ig/viewform" target="_blank" rel="noopener">Tapaia Feedback (Google Form)</a></p>
+      </div>
+
+      <p style="margin-top: 20px;"><a href="../privacy-policy/en.html">View Privacy Policy (English)</a></p>
+    </section>
+
+    <!-- Korean -->
+    <section id="panel-ko" class="lang-panel" lang="ko">
+      <h1>지원 (Support)</h1>
+      <p class="lead">Tapaia(타파이아) 사용 안내, 자주 묻는 질문 및 문의 채널입니다.</p>
+
+      <h2>자주 묻는 질문 (FAQ)</h2>
+      <details>
+        <summary>온디바이스 AI 문장 해설을 사용할 수 없을 때는 어떻게 하나요?</summary>
+        <p>6단계 문장 해설 기능은 Apple Intelligence(Foundation Models)를 기기 내부에서 실행합니다. iOS 26 이상 및 Apple Intelligence 지원 기기인지, 그리고 iOS 설정에서 Apple Intelligence가 활성화되어 있는지 확인해 주세요.</p>
+      </details>
+      <details>
+        <summary>Kokoro TTS 음성 모델은 어떻게 다운로드하거나 삭제하나요?</summary>
+        <p>앱 내 '설정' 화면에서 선택적으로 Kokoro TTS 모델을 다운로드할 수 있습니다. Kokoro TTS는 영어·일본어 음성을 지원하며(한국어는 iOS 기본 음성을 사용합니다), 다운로드 후에는 오프라인으로 재생할 수 있고 필요 없으면 같은 화면에서 언제든 삭제해 저장 공간을 확보할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>카메라로 스캔한 책 페이지나 독서 기록이 외부 서버로 전송되나요?</summary>
+        <p>아니요. Vision OCR 문자 인식, AI 문장 해설, 서재 및 독서 데이터 저장은 모두 사용자의 기기 내부에서만 처리됩니다.</p>
+      </details>
+      <details>
+        <summary>지원하는 언어는 무엇인가요?</summary>
+        <p>앱 UI, 해설 및 학습 언어로 한국어, 영어, 일본어 3개 언어를 지원합니다.</p>
+      </details>
+
+      <h2>문의 및 피드백</h2>
+      <div class="cta-box">
+        <p style="margin-top: 0;">오류 제보나 기능 제안은 익명 피드백 폼으로 보내주세요(앱 내 '설정' 화면에서도 바로 열 수 있습니다).</p>
+        <p style="margin-bottom: 0;">&bull; 익명 피드백 폼: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHkA61wNax76WZP1F6rtG53CnqZi1HLNxhQv9EpHk1IeC1ig/viewform" target="_blank" rel="noopener">Tapaia 피드백 (Google 폼)</a></p>
+      </div>
+
+      <p style="margin-top: 20px;"><a href="../privacy-policy/ko.html">개인정보처리방침 (한국어) 보기</a></p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Tapaia</span>
+      <span><a href="../privacy-policy/index.html">Privacy Policy</a></span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const supported = ["ja", "en", "ko"];
+      const buttons = document.querySelectorAll(".lang-btn");
+      const panels = document.querySelectorAll(".lang-panel");
+
+      function selectLang(lang) {
+        const target = supported.includes(lang) ? lang : "en";
+        buttons.forEach((btn) => btn.classList.toggle("active", btn.dataset.lang === target));
+        panels.forEach((panel) => panel.classList.toggle("active", panel.id === "panel-" + target));
+        document.documentElement.lang = target;
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => selectLang(btn.dataset.lang));
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const queryLang = params.get("lang");
+      const browserLang = (navigator.language || "en").slice(0, 2).toLowerCase();
+      selectLang(queryLang || browserLang);
+    })();
+  </script>
+</body>
+</html>
+
